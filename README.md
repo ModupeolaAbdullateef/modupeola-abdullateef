@@ -135,7 +135,7 @@ I care about the parts of AI engineering that production systems actually depend
 
 ## 📜 Certifications
 
-- ✅ Microsoft Certified — **AB-730**
+- ✅ Microsoft Certified — **AB-730**, **PL-900**, **PL-200**
 - 🎯 In progress: **PL-300**, **DP-600**, **DP-700**, and the Copilot/agent AB-series track
 
 <!-- List the official credential names exactly as they appear on your Microsoft transcript, and link to your Learn profile if you'd like. -->
